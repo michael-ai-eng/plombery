@@ -4,7 +4,7 @@ import RunsList from '@/components/RunsList'
 import RunsStatusChart from '@/components/RunsStatusChart'
 import {
   getPipeline,
-  getRuns,
+  listRuns,
   getTriggerRunUrl,
   runPipelineTrigger,
 } from '@/repository'
@@ -41,7 +41,7 @@ const TriggerView: React.FC = () => {
 
   const runsQuery = useQuery({
     queryKey: ['runs', triggerId, pipelineId],
-    queryFn: () => getRuns(pipelineId, triggerId),
+    queryFn: () => listRuns(pipelineId, triggerId),
     initialData: [],
     enabled: !!triggerId,
   })
