@@ -12,8 +12,8 @@ importers:
         specifier: ^0.27.16
         version: 0.27.16(react-dom@19.2.0(react@19.2.0))(react@19.2.0)
       '@handsontable/react-wrapper':
-        specifier: ^16.1.1
-        version: 16.1.1(handsontable@16.1.1)
+        specifier: ^16.2.0
+        version: 16.2.0(handsontable@16.1.1)
       '@headlessui/react':
         specifier: ^2.2.9
         version: 2.2.9(react-dom@19.2.0(react@19.2.0))(react@19.2.0)
@@ -385,8 +385,8 @@ packages:
   '@handsontable/pikaday@1.0.0':
     resolution: {integrity: sha512-1VN6N38t5/DcjJ7y7XUYrDx1LuzvvzlrFdBdMG90Qo1xc8+LXHqbWbsTEm5Ec5gXTEbDEO53vUT35R+2COmOyg==}
 
-  '@handsontable/react-wrapper@16.1.1':
-    resolution: {integrity: sha512-OPYuvXjVpQlNfGdR9iUjOttZrtRh6j6wQLlEE8wswj/hvqA8PbMhRxAbd+4cgPoAlHPalU2TfpWXgj/NBHRYZQ==}
+  '@handsontable/react-wrapper@16.2.0':
+    resolution: {integrity: sha512-VuGLcF1rgD85f2+4LWPwtp76sQbmBtVzaj+7P0YQLCxb9zG58ZDz9QKc5JSEeYkRg7k+LuSRJoOYgKdnXcLIiw==}
     peerDependencies:
       handsontable: '>=16.0.0'
 
@@ -1032,6 +1032,7 @@ packages:
 
   glob@10.4.5:
     resolution: {integrity: sha512-7Bv8RF0k6xjo7d4A/PxYLbUCfb6c+Vpd2/mB2yRDlew7Jb5hEXiCD9ibfO7wpk8i4sevK6DFny9h7EYbM3/sHg==}
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
     hasBin: true
 
   handsontable@16.1.1:
@@ -1898,7 +1899,7 @@ snapshots:
 
   '@handsontable/pikaday@1.0.0': {}
 
-  '@handsontable/react-wrapper@16.1.1(handsontable@16.1.1)':
+  '@handsontable/react-wrapper@16.2.0(handsontable@16.1.1)':
     dependencies:
       handsontable: 16.1.1
 
