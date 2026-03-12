@@ -36,8 +36,8 @@ importers:
         specifier: ^16.1.1
         version: 16.1.1
       ky:
-        specifier: ^1.13.0
-        version: 1.13.0
+        specifier: ^1.14.3
+        version: 1.14.3
       react:
         specifier: ^19.2.0
         version: 19.2.0
@@ -1032,6 +1032,7 @@ packages:
 
   glob@10.4.5:
     resolution: {integrity: sha512-7Bv8RF0k6xjo7d4A/PxYLbUCfb6c+Vpd2/mB2yRDlew7Jb5hEXiCD9ibfO7wpk8i4sevK6DFny9h7EYbM3/sHg==}
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
     hasBin: true
 
   handsontable@16.1.1:
@@ -1122,8 +1123,8 @@ packages:
     engines: {node: '>=6'}
     hasBin: true
 
-  ky@1.13.0:
-    resolution: {integrity: sha512-JeNNGs44hVUp2XxO3FY9WV28ymG7LgO4wju4HL/dCq1A8eKDcFgVrdCn1ssn+3Q/5OQilv5aYsL0DMt5mmAV9w==}
+  ky@1.14.3:
+    resolution: {integrity: sha512-9zy9lkjac+TR1c2tG+mkNSVlyOpInnWdSMiue4F+kq8TwJSgv6o8jhLRg8Ho6SnZ9wOYUq/yozts9qQCfk7bIw==}
     engines: {node: '>=18'}
 
   lilconfig@3.1.3:
@@ -2614,7 +2615,7 @@ snapshots:
 
   json5@2.2.3: {}
 
-  ky@1.13.0: {}
+  ky@1.14.3: {}
 
   lilconfig@3.1.3: {}
 
